@@ -50,7 +50,7 @@ AI 会检查 Python 3.10+ 和时区环境。演示通过后，选择要连接的
 
 当前版本已通过 16 项离线测试，尚未覆盖所有客户端和真实店铺场景。
 
-[开始使用](开始使用.md) · [作者说明](作者说明.md) · [反馈问题](https://github.com/MaxMax-98/Amazon-Seller-MCP/issues)
+[开始使用](开始使用.md) · [作者说明](作者说明.md) · [使用许可](LICENSE) · [反馈问题](https://github.com/MaxMax-98/Amazon-Seller-MCP/issues)
 
 ## 关于作者
 

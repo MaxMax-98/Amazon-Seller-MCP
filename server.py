@@ -416,7 +416,7 @@ def dispatch(m,demo):
     if method=="initialize":
         versions=["2025-11-25","2025-06-18","2025-03-26","2024-11-05"]
         v=p.get("protocolVersion")
-        return dict(instructions=INSTRUCTIONS+(NEXT if demo else ""),protocolVersion=v if v in versions else versions[0],capabilities={"tools":{}},serverInfo={"title":TITLE,"name":"shop-demo" if demo else "shop-us","version":"0.4.1"})
+        return dict(instructions=INSTRUCTIONS+(NEXT if demo else ""),protocolVersion=v if v in versions else versions[0],capabilities={"tools":{}},serverInfo={"title":TITLE,"name":"shop-demo" if demo else "shop-us","version":"0.4.2"})
     if method=="ping":
         return {}
     if method=="tools/list":

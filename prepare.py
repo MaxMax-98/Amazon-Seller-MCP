@@ -64,6 +64,10 @@ def prepare():
         print(json.dumps({"mcpServers":{key:{"command":sys.executable,"args":args}}},ensure_ascii=False))
 
 def main(args):
+    if len(args)==2 and args[0]=="--probe-version":
+        info=server.dispatch({"method":"initialize"},True)["serverInfo"]
+        server.require(info["version"]==args[1],"发布版本与服务版本不一致。")
+        return
     if not args:
         return prepare()
     server.require(len(args)==2 and args[0] in ("init","check") and args[1] in ("sp","ads","both"),"请选择 init 或 check，以及 sp、ads 或 both。")

@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env*
+config.json
+.shopbridge-us/
+*.pem
+*.key
+*.log
+*.zip
+*.csv
+*.xlsx

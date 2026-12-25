@@ -1,0 +1,17 @@
+{
+  "sp": {
+    "enabled": true,
+    "store_name": "请填写美国站完整店铺名",
+    "client_id": "请粘贴销售应用的 Client ID（常见开头 amzn1.application-oa2-client.）",
+    "client_secret": "请粘贴销售应用的 Client Secret（常见开头 amzn1.oa2-cs.）",
+    "refresh_token": "请粘贴销售应用的 Refresh Token（常见开头 Atzr|）"
+  },
+  "ads": {
+    "enabled": true,
+    "seller_id": "请填写美国站 Seller ID",
+    "profile_id": "请填写美国站广告 Profile ID 数字",
+    "client_id": "请粘贴广告应用的 Client ID（常见开头 amzn1.application-oa2-client.）",
+    "client_secret": "请粘贴广告应用的 Client Secret（常见开头 amzn1.oa2-cs.）",
+    "refresh_token": "请粘贴广告应用的 Refresh Token（常见开头 Atzr|）"
+  }
+}
